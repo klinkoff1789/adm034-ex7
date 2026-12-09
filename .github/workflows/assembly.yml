@@ -266,10 +266,6 @@ jobs:
           echo "Runner OS: ${{ runner.os }}"
           echo "Run number: ${{ github.run_number }}"
 
-      - name: Fail on Linux
-        if: runner.os == 'Linux'
-        run: exit 1
-
   deploy_car:
     needs: test_car
     if: github.ref_name == 'main'
